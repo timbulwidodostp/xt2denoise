@@ -1,0 +1,4 @@
+D 'xt2denois': Denoise second moments in panel event study estimates use xt2denoise With STATA 19
+D
+F xt2denois.ado
+F xt2denois.hlp
