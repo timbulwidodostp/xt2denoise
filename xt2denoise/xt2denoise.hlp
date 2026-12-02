@@ -2,12 +2,12 @@ Description
 -----------
 
 ^xt2denoise^ denoises second moments in panel event studies.
-This package implements the debiasing estimator of Koren, Orb·n, and Telegdy (2025) to correct for small-sample bias in fixed-effect estimates of second moments in panel event studies
+This package implements the debiasing estimator of Koren, Orb√°n, and Telegdy (2025) to correct for small-sample bias in fixed-effect estimates of second moments in panel event studies
    
 Examples
 --------
 
- . ^net install quaids, from("https://raw.githubusercontent.com/timbulwidodostp/xt2denoise/main/xt2denoise") replace^
+ . ^net install xt2denoise, from("https://raw.githubusercontent.com/timbulwidodostp/xt2denoise/main/xt2denoise") replace^
  . ^import excel "https://raw.githubusercontent.com/timbulwidodostp/xt2denoise/main/xt2denoise/xt2denoise.xlsx", sheet("Sheet1") firstrow clear^
  . ^xtset fake_id year^
  . ^xt2denoise lnR, z(z) treatment(treatment) control(control) pre(3) post(3)^
